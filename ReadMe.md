@@ -1,161 +1,240 @@
-
-<!-- ╔══════════════════════════════════════════════════════╗ -->
-<!--                  PREMIUM GITHUB PROFILE               -->
-<!-- ╚══════════════════════════════════════════════════════╝ -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111827,100:00F5FF&height=220&section=header&text=YOUR%20NAME&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=16&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:003B00,100:00FF41&height=220&section=header&text=MIRONSOX&fontSize=75&fontColor=00FF41&fontAlignY=50&animation=twinkling&stroke=00FF41&strokeWidth=1" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+YOUR+NAME+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Building+Digital+Experiences+%F0%9F%9A%80;Turning+Ideas+Into+Reality+%E2%9C%A8;Always+Learning.+Always+Growing." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=2000&pause=700&color=00FF41&center=true&vCenter=true&width=800&lines=INITIALIZING+SYSTEM...;ACCESS+GRANTED+%5Bmironsox%5D;FULL+STACK+DEVELOPER;BUILDING+THE+FUTURE+WITH+CODE;THINK+%7C+BUILD+%7C+INNOVATE;WELCOME+TO+MY+DIGITAL+WORLD" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=00F5FF&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=FOLLOWERS&style=for-the-badge&color=7C3AED&logo=github" />
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=TOTAL%20STARS&style=for-the-badge&color=F59E0B&logo=github" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=for-the-badge&logo=statuspage&logoColor=black" />
+<img src="https://img.shields.io/badge/ROLE-FULL%20STACK-00FF41?style=for-the-badge&logo=codeforces&logoColor=black" />
+<img src="https://komarev.com/ghpvc/?username=mironsox&label=VISITORS&color=00FF41&style=for-the-badge" />
+
+<br/><br/>
+
+<a href="https://github.com/mironsox">
+<img src="https://img.shields.io/github/followers/mironsox?style=social&label=Follow%20Me" />
+</a>
 
 </div>
 
 ---
 
-## ◈ ABOUT ME
+<div align="center">
 
-<img align="right" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
-
-```yaml
-name: YOUR NAME
-location: Uzbekistan 🇺🇿
-role: Software Developer
-focus:
-  - Full Stack Development
-  - Web Technologies
-  - Creative Solutions
-currently_learning:
-  - Advanced Programming
-  - System Design
-  - New Technologies
-motto: "Code. Create. Innovate."
+```text
+┌─────────────────────────────────────────────────────────┐
+│                                                         │
+│   M I R O N S O X  //  SYSTEM INITIALIZED               │
+│                                                         │
+│   > Identity     : Full Stack Developer                 │
+│   > Location     : Uzbekistan                           │
+│   > Environment  : Web Development                      │
+│   > Mindset      : Innovation & Engineering             │
+│   > Status       : Building Something Extraordinary     │
+│                                                         │
+│   > ACCESS GRANTED                                      │
+│                                                         │
+└─────────────────────────────────────────────────────────┘
 ```
 
-- 🚀 Passionate about building modern applications.
-- 💡 Turning complex problems into elegant solutions.
-- 🧠 Constantly exploring new technologies.
-- 🎯 Focused on clean code and great user experiences.
-- ⚡ Believe in continuous learning and improvement.
+</div>
+
+## `01` // WHO AM I?
+
+<img align="right" width="300" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" />
+
+```js
+const mironsox = {
+    username: "mironsox",
+    role: "Full Stack Developer",
+    country: "Uzbekistan 🇺🇿",
+
+    interests: [
+        "Web Development",
+        "Software Engineering",
+        "UI / UX",
+        "Automation",
+        "Problem Solving"
+    ],
+
+    mindset: "Never Stop Learning",
+
+    motto: "Turning Ideas Into Reality"
+};
+```
+
+- ⚡ Building modern digital experiences.
+- 🧠 Exploring new technologies and architectures.
+- 🔥 Passionate about clean and scalable code.
+- 🚀 Creating projects that solve real problems.
+- 💻 Always experimenting and improving.
 
 <br clear="right"/>
 
 ---
 
-## ◈ TECH ARSENAL
-
-### Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,html,css" />
-</p>
-
-### Frontend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,sass,bootstrap,redux" />
-</p>
-
-### Backend & Database
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,fastapi,mongodb,postgres,mysql,redis" />
-</p>
-
-### Tools & Platforms
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma,postman,vercel,aws" />
-</p>
-
----
-
-## ◈ GITHUB ANALYTICS
+## `02` // TECH STACK
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=7C3AED&text_color=FFFFFF&rank_icon=github" />
+### FRONTEND
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF&langs_count=10" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,sass,bootstrap&theme=dark" />
+
+### BACKEND
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,fastapi,php,java&theme=dark" />
+
+### DATABASES
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,firebase,supabase&theme=dark" />
+
+### TOOLS & ENVIRONMENT
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma,postman,vercel,aws&theme=dark" />
+
+</div>
+
+---
+
+## `03` // GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mironsox&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF&rank_icon=github&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mironsox&layout=donut-vertical&hide_border=true&bg_color=000000&title_color=00FF41&text_color=FFFFFF&langs_count=8" />
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&background=050816&ring=00F5FF&fire=7C3AED&currStreakLabel=00F5FF&sideLabels=FFFFFF&dates=AAAAAA" />
+<img width="80%" src="https://streak-stats.demolab.com?user=mironsox&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=888888" />
 
 </div>
 
 ---
 
-## ◈ CONTRIBUTION ACTIVITY
+## `04` // CONTRIBUTION MATRIX
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050816&color=00F5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20GRAPH" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mironsox&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20%2F%2F%20CONTRIBUTION%20LOG" width="100%" />
+
+### 3D CONTRIBUTION VISUALIZATION
+
+<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution graph" />
+
+### CONTRIBUTION SNAKE
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mironsox/mironsox/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mironsox/mironsox/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/mironsox/mironsox/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
 
 ---
 
-## ◈ GITHUB TROPHIES
+## `05` // FEATURED PROJECTS
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=7" width="100%" />
-
-</div>
-
----
-
-## ◈ FEATURED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME/PROJECT_1">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PROJECT_1&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF" />
+<a href="https://github.com/mironsox/PROJECT_1">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mironsox&repo=PROJECT_1&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF" />
+</a>
+<a href="https://github.com/mironsox/PROJECT_2">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mironsox&repo=PROJECT_2&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF" />
 </a>
 
-<a href="https://github.com/YOUR_USERNAME/PROJECT_2">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PROJECT_2&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF" />
+<a href="https://github.com/mironsox/PROJECT_3">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mironsox&repo=PROJECT_3&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF" />
+</a>
+<a href="https://github.com/mironsox/PROJECT_4">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mironsox&repo=PROJECT_4&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF" />
 </a>
 
 </div>
 
 ---
 
-## ◈ DEVELOPER QUOTE
+## `06` // CODING ACTIVITY
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="85%" />
+### WAKATIME ANALYTICS
+
+<img width="75%" src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=FFFFFF&layout=compact" />
 
 </div>
 
 ---
 
-## ◈ CONNECT WITH ME
+## `07` // SPOTIFY TRANSMISSION
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GITHUB-050816?style=for-the-badge&logo=github&logoColor=white" />
+### NOW PLAYING
+
+<a href="https://open.spotify.com/">
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_USER_ID&cover_image=true&theme=default&show_offline=false&background_color=000000&interchange=false" width="75%" alt="Spotify currently playing" />
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LINKEDIN-050816?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</div>
+
+---
+
+## `08` // ACHIEVEMENT DATABASE
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=mironsox&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" />
+
+</div>
+
+---
+
+## `09` // TERMINAL SESSION
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=1500&pause=600&color=00FF41&center=true&vCenter=true&width=700&height=140&lines=%24+whoami;mironsox; %24+cat+mission.txt;Build.+Learn.+Innovate.;%24+git+status;Everything+is+under+development...;%24+echo+%22Hello+World%22;Hello%2C+World!+%F0%9F%9F%A2" />
+
+```bash
+┌──(mironsox㉿github)-[~/portfolio]
+└─$ ./start.sh
+
+[+] Loading developer profile...
+[+] Initializing technologies...
+[+] Connecting to GitHub...
+[+] Loading creativity...
+[✓] All systems operational.
+
+mironsox@github:~$ _
+```
+
+</div>
+
+---
+
+## `10` // CONNECT TO THE NETWORK
+
+<div align="center">
+
+<a href="https://github.com/mironsox">
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00FF41" />
 </a>
 
 <a href="https://t.me/YOUR_TELEGRAM">
-<img src="https://img.shields.io/badge/TELEGRAM-050816?style=for-the-badge&logo=telegram&logoColor=00BFFF" />
+<img src="https://img.shields.io/badge/TELEGRAM-000000?style=for-the-badge&logo=telegram&logoColor=00FF41" />
+</a>
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41" />
 </a>
 
 <a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/EMAIL-050816?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+<img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00FF41" />
 </a>
 
 </div>
@@ -164,12 +243,21 @@ motto: "Code. Create. Innovate."
 
 <div align="center">
 
-### 「 FIRST, SOLVE THE PROBLEM. THEN, WRITE THE CODE. 」
+```text
+01001101 01001001 01010010 01001111 01001110 01010011 01001111 01011000
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:111827,100:050816&height=120&section=footer&animation=fadeIn" />
+[ SYSTEM MESSAGE ]
 
-**Thanks for visiting my profile!**
+Don't just write code.
+Build something that matters.
 
-<img src="https://img.shields.io/badge/BUILT%20WITH-PASSION-00F5FF?style=for-the-badge" />
+> END OF TRANSMISSION_
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B00,100:000000&height=130&section=footer&animation=twinkling" width="100%" />
+
+**MIRONSOX // DIGITAL ARCHITECT**
+
+<sub>Designed with passion. Powered by code. 🟢</sub>
 
 </div>
