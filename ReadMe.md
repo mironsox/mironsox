@@ -1,45 +1,26 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Salom%2C+men+Mironsoxman+%F0%9F%91%8B;Dasturlashni+o'rganayapman+%F0%9F%92%BB;Kichik+g'oyalardan+katta+loyihalar+yarataman+%F0%9F%9A%80" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Mironsox&fontSize=70&fontAlignY=35&color=0:00F5A0,100:00D9F5&fontColor=ffffff&animation=twinkling" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mironsox&style=for-the-badge&color=blue" />
-  <a href="https://github.com/mironsox?tab=followers">
-    <img src="https://img.shields.io/github/followers/mironsox?style=for-the-badge&logo=github&color=blue" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=800&color=00D9F5&center=true&vCenter=true&width=700&lines=Salom%2C+men+Mironsoxman+%F0%9F%91%8B;Frontend+dasturchi+bo'lish+yo'lidayman;Kichik+g'oyalardan+katta+loyihalar+yarataman" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mironsox&style=for-the-badge&color=00d9f5" />
+  <a href="https://mironsox.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Ko'rish-00D9F5?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-  <a href="https://github.com/mironsox?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Ko'rish-success?style=for-the-badge&logo=github" />
-  </a>
 </p>
 
 ---
 
-## 🧑‍💻 Men haqimda
+## `> whoami`
 
-Men dasturlash yo‘lini endi borayotganini xursandlik bilan o‘rganib borayotgan o‘quvchiman.
-
-- 🌱 Hozircha asosiy e’tiborim: **HTML, CSS va JavaScript**
-- 🚀 Maqsad: **haqiqiy hayotdagi muammolarni yechuvchi loyihalar yaratish**
-- 🎯 Kelajakka: **mustaqil ishlaydigan, toza va foydali mahsulotlar**
-- 💡 Har kuni biror narsa o‘rganib, kodga qo‘shishga harakat qilaman
-
----
-
-## 🛠 Texnologiyalar
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" />
-</p>
-
----
-
-## 🚀 Mening o‘quv yo‘lim
+> Yosh dasturchiman, web texnologiyalarni o‘rganib, har kuni yangi loyihalar yarataman.
 
 ```text
-1. HTML va CSS asoslarini puxta o‘rganish
-2. JavaScript bilan interaktiv saytlar yaratish
-3. Git va GitHub workflow’ni amaliy o‘rganish
-4. API va backend texnologiyalarini o‘zlashtirish
-5. Open-source loyihalarda ishtirok etish
-6. Portfolio va professional loyihalar yaratish
+NÂ°01   Asosiy yo'nalish  →  Frontend Development
+N°02   Hozir o'rganilmoqda  →  JavaScript, Git, Responsive UI
+N°03   Maqsad  →  Foydali va chiroyli web loyihalar
+N°04   Quyidagi  →  React, TypeScript, API
